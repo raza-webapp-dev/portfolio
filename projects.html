@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ali Raza — Projects</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="theme-dark">
+  <header class="site-header">
+    <div class="brand">
+      <div class="name">Ali Raza</div>
+      <div class="sub">Projects</div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html" class="active">Projects</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>My Projects</h1>
+      <p class="muted lead">I present two required projects — final year project first.</p>
+
+      <div class="project-filter">
+        <label>Filter by tech:</label>
+        <select id="techFilter">
+          <option value="all">All</option>
+          <option value="web">Web</option>
+          <option value="ml">ML</option>
+          <option value="mobile">Mobile</option>
+        </select>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid">
+        <!-- Project 1: Final Year Project -->
+        <article class="project card" data-tech="ml">
+          <h3>Smart Attendance System (Final Year Project)</h3>
+          <p class="muted">An attendance system using face recognition and web portal for reports.</p>
+          <ul class="meta-list">
+            <li><strong>Technologies:</strong> Python, OpenCV, Flask, HTML/CSS, JS</li>
+            <li><strong>Problem:</strong> Manual attendance is time-consuming and error-prone.</li>
+            <li><strong>Unique Proposition:</strong> Real-time face detection with web dashboard.</li>
+            <li><strong>Competitors:</strong> Traditional biometric scanners, manual registers.</li>
+            <li><a href="smart-attendance.html" target="_blank">See More</a></li>
+          </ul>
+        </article>
+
+        <!-- Project 2: Final Year Project -->
+        <article class="project card" data-tech="web">
+          <h3>Portfolio Website</h3>
+          <p class="muted">A responsive portfolio to showcase projects and resume.</p>
+          <ul class="meta-list">
+            <li><strong>Technologies:</strong> HTML, CSS, Vanilla JS</li>
+            <li><strong>Problem:</strong> Need for personal branding and project showcase.</li>
+            <li><strong>Unique Proposition:</strong> Lightweight, fast, and accessible design.</li>
+            <li><strong>Competitors:</strong> Templates and basic resume pages.</li>
+            <li><a href="portfolio-web.html" target="_blank">See More</a></li>
+          </ul>
+        </article>
+
+
+        <!-- with Prime Auto Parts  -->
+        <article class="project card" data-tech="mobile">
+          <h3>Prime Auto Parts</h3>
+          <p class="muted">An online platform for buying and selling auto parts with inventory management and customer
+            support features.</p>
+          <ul class="meta-list">
+            <li><strong>Technologies:</strong> HTML, CSS, JavaScript, PHP, MySQL</li>
+            <li><strong>Problem:</strong> Customers face difficulty finding specific auto parts online; inventory
+              management is fragmented.</li>
+            <li><strong>Unique Proposition:</strong> Centralized marketplace for auto parts with search filters, product
+              details, and order tracking.</li>
+            <li><strong>Competitors:</strong> Local auto parts shops, generic e-commerce platforms.</li>
+            <li><a href="prime-auto.html" target="_blank">See More</a></li>
+          </ul>
+        </article>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 Ali Raza — The University of Lahore</div>
+    <div class="social">
+      <a href="https://github.com/raza-webapp-dev" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/ali-raza-533785266/?skipRedirect=true" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
